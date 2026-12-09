@@ -1,3 +1,5 @@
+NAMA: Ardiyanti 
+NPM : 40022
 # Aplikasi Laporan Kondisi Lapangan
 
 Aplikasi React Native dengan Expo dan TypeScript untuk mencatat kondisi lokasi secara offline. Data laporan disimpan di SQLite lokal perangkat.
@@ -9,7 +11,7 @@ Aplikasi React Native dengan Expo dan TypeScript untuk mencatat kondisi lokasi s
 - Ubah dan hapus laporan.
 - Validasi lokasi wajib diisi dan pilihan status sesuai ketentuan tugas.
 
-## Menjalankan di Windows
+## Cara Menjalankan 
 
 Pada komputer ini tersedia Node.js 24 LTS portable di `.tools/node-v24.22.3-win-x64`. Node dan dependensi lokal diabaikan GitHub agar repositori hanya memuat berkas sumber. Jika menjalankan hasil clone di komputer lain, pasang Node.js minimal 22.13; skrip akan menggunakan Node.js sistem bila runtime portable tidak ada.
 
